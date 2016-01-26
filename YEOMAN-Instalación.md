@@ -4,3 +4,6 @@
 4.- Necesitamos el Github Desktop.
 5.- Bootstrap.
 
+
+YO, es un generador de aplicaciones.
+BOWER instala CSS y JAVASCRIPT.
